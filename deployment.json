@@ -1,0 +1,38 @@
+{
+  "contractName": "DomainAttest",
+  "network": "studionet",
+  "rpcUrl": "https://studio.genlayer.com/api",
+  "contractAddress": "0x73682ce60a382FB044B552b54B65D41943292fF9",
+  "explorerUrl": "https://explorer-studio.genlayer.com/address/0x73682ce60a382FB044B552b54B65D41943292fF9",
+  "deployer": "0xf86368EE5C46bbad16aB8371528292f5982e65aA",
+  "deployedAt": "2026-12-26T11:50:45.738Z",
+  "transactions": {
+    "deploy": "0x46242af8ca0cb611d97f1ce50c5573235c1b75a1dc73ffdb5849b713873d41fa",
+    "registerPolicy": "0x99fcc7b84cdf366b18eb2dad442f9c6458ea1d8e911ca7e4d29fc12d37cd62be",
+    "verifyDomain": "0xf300f22f144f58d3951173ae217e9f6ed424db1206cfef90b0220803c93670bc"
+  },
+  "summaryStats": {
+    "active_policies": 1,
+    "total_attestations": 1,
+    "total_policies": 1,
+    "total_revocations": 0
+  },
+  "sampleAttestation": {
+    "attestation_id": "cf-dnssec:1",
+    "challenge_reason": "",
+    "challenger": "",
+    "cloudflare_matched": true,
+    "dnssec_both": true,
+    "domain": "cloudflare.com",
+    "google_matched": true,
+    "policy_id": "cf-dnssec",
+    "proof_mask": 15,
+    "status": "ACTIVE",
+    "subject_label": "Cloudflare Root",
+    "submitter": "0xf86368EE5C46bbad16aB8371528292f5982e65aA",
+    "trust_score": 100,
+    "txt_proof_sha256": "efbe6abe343ea7948da73087e4e46cf89a7a82474c2a1ae476ba2198881a90a7",
+    "verdict": "VERIFIED_QUORUM_DNSSEC",
+    "well_known_matched": true
+  }
+}
